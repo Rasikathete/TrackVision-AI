@@ -1,0 +1,33 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Environment & local databases
+.env
+backend/database/*.db
+backend/database/*.sqlite*
+
+# Model weights & generated video/report binaries
+*.pt
+*.onnx
+datasets/MOT17/*/video.mp4
+datasets/MOT17/*/gt/
+datasets/MOT17/*/seqinfo.ini
+output/processed_videos/*
+!output/processed_videos/.gitkeep
+output/reports/*
+!output/reports/.gitkeep
+output/uploads/*
+!output/uploads/.gitkeep
+
+# Frontend dependencies & build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
